@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Api_Consumo</string>
+    <string name="get">Titulo del Get</string>
+    <string name="cuerpo_del_get">Cuerpo del get</string>
+    <string name="titulo_post">titulo Post</string>
+    <string name="crear_post">Crear Post</string>
+    <string name="respuesta_de_la_api">Respuesta de la API:</string>
+    <string name="consumo_api">Consumo Api</string>
+    <string name="post">POST</string>
+    <string name="put">PUT</string>
+    <string name="delete">DELETE</string>
+    <string name="get1">GET</string>
+</resources>
